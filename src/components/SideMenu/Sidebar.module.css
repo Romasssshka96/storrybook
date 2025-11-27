@@ -1,0 +1,100 @@
+/* Sidebar.module.css */
+.container {
+  position: relative;
+  display: inline-block;
+}
+
+.toggleButton {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 100;
+  width: 50px;
+  height: 50px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.toggleButton span {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  margin: 3px 0;
+  transition: transform 0.3s, opacity 0.3s, background-color 0.3s;
+}
+
+/* Скрытое состояние чекбокса */
+.checkbox {
+  display: none;
+}
+
+/* Боковое меню */
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: -300px;
+  width: 300px;
+  height: 100vh;
+  background-color: #2c3e50;
+  color: white;
+  transition: right 0.4s ease-out;
+  z-index: 99;
+  padding-top: 80px;
+  overflow-y: auto;
+}
+
+/* Выдвигаем при checked */
+.checkbox:checked ~ .sidebar {
+  right: 0;
+}
+
+/* Оверлей */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.4s, visibility 0.4s;
+  z-index: 98;
+}
+
+.checkbox:checked ~ .overlay {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Список меню */
+.menuList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menuItem {
+  padding: 15px 25px;
+  border-bottom: 1px solid #34495e;
+}
+
+.menuLink {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.2s;
+  display: block;
+}
+
+.menuLink:hover {
+  color: #3498db;
+}

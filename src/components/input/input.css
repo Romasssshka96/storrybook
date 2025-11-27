@@ -1,0 +1,11 @@
+.input{
+    width: '100%';
+    padding: '10px 40px 10px 12px';
+    paddingRight: '72px';
+    fontSize: '16px';
+    border: '1px solid #d1d5db';
+    borderRadius: '6px';
+    outline: 'none';
+    backgroundColor: disabled ? '#f9fafb' : 'white';
+    color: disabled ? '#9ca3af' : 'inherit';
+}
