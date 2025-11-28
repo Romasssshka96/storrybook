@@ -1,4 +1,3 @@
-// Sidebar.stories.tsx
 import type { Meta, StoryObj } from '@storybook/react';
 import Sidebar from '../components/SideMenu/SidebarMenu';
 
@@ -22,7 +21,21 @@ export const Default: Story = {
       { label: 'О нас', href: '#' },
       { label: 'Услуги', href: '#' },
       { label: 'Контакты', href: '#' },
-      { label: 'Блог', href: '#' },
+      { label: 'git', href: '#' },
+    ],
+  },
+};
+
+export const Longer: Story = {
+  args: {
+    items: [
+    { label: 'Главная', href: '#' },
+    { label: 'О нас', href: '#' },
+    { label: 'Услуги', href: '#' },
+    { label: 'Контакты', href: '#' },
+    { label: 'Блог', href: '#' },
+    { label: 'Спасибо за внимание ', href: '#' },
+    { label: 'Хорошего дня ', href: '#' },
     ],
   },
 };
@@ -35,3 +48,13 @@ export const WithLongList: Story = {
     })),
   },
 };
+
+
+
+
+
+
+
+
+
+

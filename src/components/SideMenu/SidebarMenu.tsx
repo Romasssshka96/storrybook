@@ -1,6 +1,6 @@
-// Sidebar.tsx
 import React from 'react';
 import styles from './Sidebar.module.css';
+
 
 export interface SidebarProps {
   items: { label: string; href: string }[];
@@ -13,7 +13,6 @@ const Sidebar: React.FC<SidebarProps> = ({
 }) => {
   return (
     <div className={styles.container}>
-      {/* Скрытое состояние переключателя */}
       <input
         type="checkbox"
         id="sidebar-toggle"
@@ -21,23 +20,20 @@ const Sidebar: React.FC<SidebarProps> = ({
         aria-label={toggleButtonAriaLabel}
       />
 
-      {/* Оверлей */}
       <label htmlFor="sidebar-toggle" className={styles.overlay}></label>
 
-      {/* Кнопка-гамбургер */}
       <label htmlFor="sidebar-toggle" className={styles.toggleButton} aria-hidden="true">
         <span></span>
         <span></span>
         <span></span>
       </label>
 
-      {/* Боковое меню */}
       <nav className={styles.sidebar} aria-label="Основное меню">
         <ul className={styles.menuList}>
           {items.map((item, index) => (
             <li key={index} className={styles.menuItem}>
               <a href={item.href} className={styles.menuLink}>
-                {item}
+                {item.label}
               </a>
             </li>
           ))}

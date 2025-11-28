@@ -1,3 +1,82 @@
+**How to Run**
+
+1. Clone or navigate to the project directory
+
+git clone <https://github.com/Romasssshka96/storrybook>
+
+
+2. Install dependencies
+
+npm install
+# or
+pnpm install
+# or
+yarn install
+
+
+3. Start the development server
+
+npm run dev
+
+
+4. Start Storybook
+
+npm run storybook
+
+ Storybook opens at: http://localhost:6006
+------------------------------------------------
+
+
+# Independent UI Components Demo
+
+A lightweight React demo showcasing three reusable, self-contained UI components built with **Vite + TypeScript , fully compatible with **Storybook** for documentation and testing.
+
+No external UI libraries — pure HTML, CSS, and React.
+
+---
+
+##  Components
+
+1. **Sidebar**
+- A right-side sliding navigation menu.
+- Opens/closes via hamburger button in the top-right corner.
+- Built with pure CSS (no JavaScript for toggle animation) 
+- Smooth transition with overlay background.
+
+States (screenshots included):
+![Sidebar def](screenshots/sideBar_default.png)
+![Sidebar def](screenshots/sideBar_long.png)
+
+
+---
+
+### 2. **Toast Notification**
+- A non-intrusive message that appears on page load.
+- Automatically disappears after 5 seconds.
+- Positioned at the botom-right corner with subtle fade-in/out animation.
+
+States (screenshots included):
+![Sidebar def](screenshots/toast_default.png)
+![Sidebar def](screenshots/toast_err.png)
+
+---
+
+### 3. **Password Input**
+- A secure text input with built-in toggle for password visibility.
+- Includes a "clear" button (×) when value is present.
+- Fully accessible (aria-labels, keyboard support).
+
+States (screenshots included):
+![Sidebar def](screenshots/pas_default.png)
+![Sidebar def](screenshots/pas_uncontrol.png)
+
+---
+
+## 🖼️ Screenshots
+Each component is documented with two visual states in the `screenshots/` folder:
+
+
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
